@@ -1,11 +1,9 @@
 # Diabetes-Prediction-System
-Predicts diabetes risk from health data using ML. Streamlit-powered web app with a trained model for instant results.
-
-
-🩺 Diabetes Prediction System:
 
 A machine learning-based web application that predicts the likelihood of diabetes in an individual based on health parameters.
 The project uses a trained ML model and a Streamlit interface for easy interaction.
+
+
 
 🚀 Features:
 
@@ -18,6 +16,8 @@ Pre-trained ML model saved using Pickle for fast predictions
 Real-time input processing
 
 Lightweight and deployable anywhere
+
+
 
 🛠 Tech Stack:
 
